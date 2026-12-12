@@ -41,7 +41,7 @@ a:hover { color: var(--muted); }
 }
 .mark { font-family: "Arial Black", var(--body); font-weight: 900; font-size: 1.75rem; line-height: 1; text-decoration: none; letter-spacing: -0.08em; }
 .top nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.75rem clamp(1rem, 2.5vw, 2.75rem); }
-.top nav a, .eyebrow, .work-link, .section-index, .links, .cv .when, .facts dt, footer {
+.top nav a, .work-link, .section-index, .links, .cv .when, .facts dt, footer {
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.1em;
@@ -51,7 +51,6 @@ a:hover { color: var(--muted); }
 .top nav a:hover { text-decoration: underline; }
 
 .hero { padding: clamp(3rem, 7vw, 7rem) var(--gutter) clamp(3rem, 6vw, 6rem); }
-.eyebrow { margin: 0 0 2.5rem; color: var(--muted); }
 h1 {
   margin: 0;
   color: var(--white);
@@ -174,7 +173,6 @@ footer a { text-decoration: none; }
   .top { flex-direction: column; align-items: flex-start; gap: 1.25rem; }
   .top nav { justify-content: flex-start; flex-wrap: nowrap; max-width: 100%; overflow-x: auto; gap: clamp(0.5rem, 2vw, 1.25rem); }
   .top nav a { flex-shrink: 0; white-space: nowrap; }
-  .eyebrow { font-size: 0.65rem; letter-spacing: 0.08em; }
   .hero-bottom { flex-direction: column; align-items: flex-start; }
   .sheet { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 48vw; }
   .reels, .music-grid { grid-template-columns: minmax(0, 1fr); }
