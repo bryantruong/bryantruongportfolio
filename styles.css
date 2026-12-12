@@ -94,15 +94,13 @@ h3 { margin: 0 0 0.5rem; color: var(--white); font-size: 1rem; font-weight: 700;
 
 .sheet {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  grid-auto-rows: clamp(9rem, 18vw, 19rem);
-  grid-auto-flow: dense;
-  gap: 0.6rem;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: clamp(0.6rem, 1.25vw, 1.25rem);
 }
-.frame { margin: 0; position: relative; overflow: hidden; background: var(--surface); }
-.frame.tall { grid-row: span 2; }
-.frame.wide { grid-column: span 2; }
-.frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.frame { grid-column: span 6; aspect-ratio: 3 / 2; margin: 0; position: relative; overflow: hidden; background: var(--surface); }
+.frame.feature { grid-column: span 8; aspect-ratio: auto; }
+.frame.portrait { grid-column: span 4; aspect-ratio: 3 / 4; }
+.frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
 .frame figcaption {
   position: absolute;
   z-index: 1;
@@ -174,7 +172,9 @@ footer a { text-decoration: none; }
   .top nav { justify-content: flex-start; flex-wrap: nowrap; max-width: 100%; overflow-x: auto; gap: clamp(0.5rem, 2vw, 1.25rem); }
   .top nav a { flex-shrink: 0; white-space: nowrap; }
   .hero-bottom { flex-direction: column; align-items: flex-start; }
-  .sheet { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 48vw; }
+  .sheet { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+  .frame, .frame.feature, .frame.portrait { grid-column: auto; aspect-ratio: 3 / 2; }
+  .frame.portrait { aspect-ratio: 2 / 3; }
   .reels, .music-grid { grid-template-columns: minmax(0, 1fr); }
   .reel.feature { grid-row: auto; }
   .cv li { grid-template-columns: minmax(0, 1fr); gap: 0.75rem; }
