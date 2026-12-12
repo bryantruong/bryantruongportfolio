@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bryan Truong — photography, video, music, engineering</title>
+  <meta name="description" content="Bryan Truong (BT) is a Washington, DC photographer, videographer, keyboardist in Kids Table, and software engineer.">
+  <meta property="og:title" content="Bryan Truong">
+  <meta property="og:description" content="Photography, video, music and engineering from Washington, DC.">
+  <meta property="og:url" content="https://bryan-truong.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#photo">Skip to work</a>
+
+  <header class="top">
+    <a class="mark" href="#top" aria-label="Bryan Truong, home">BT</a>
+    <nav aria-label="Sections">
+      <a href="#photo">Photo</a>
+      <a href="#video">Video</a>
+      <a href="#music">Music</a>
+      <a href="#engineering">Engineering</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO: name set big, a live timecode of the current time in DC -->
+    <section class="hero">
+      <p class="tc" aria-label="Current time in Washington, DC">
+        <span id="timecode">03:00:00;00</span>
+        <span class="tc-place">Washington, DC</span>
+      </p>
+      <h1>Bryan<br>Truong</h1>
+      <p class="lede">
+        I shoot photos and video, play keys in the DC band Kids Table,
+        and build the back-end systems that keep GPU clusters healthy.
+        Most of my best work happens somewhere around 3&nbsp;a.m.
+      </p>
+    </section>
+
+    <!-- PHOTO: drop files into /images named photo-01.jpg … photo-09.jpg -->
+    <section id="photo" class="block">
+      <h2>Photo</h2>
+      <p class="intro">Shows, portraits and city at night, mostly on a Sony a7&nbsp;IV.</p>
+      <div class="sheet">
+        <figure class="frame tall"><img src="images/photo-01.jpg" alt="Photo 1 — replace with a description" loading="lazy"><figcaption>01</figcaption></figure>
+        <figure class="frame"><img src="images/photo-02.jpg" alt="Photo 2 — replace with a description" loading="lazy"><figcaption>02</figcaption></figure>
+        <figure class="frame"><img src="images/photo-03.jpg" alt="Photo 3 — replace with a description" loading="lazy"><figcaption>03</figcaption></figure>
+        <figure class="frame wide"><img src="images/photo-04.jpg" alt="Photo 4 — replace with a description" loading="lazy"><figcaption>04</figcaption></figure>
+        <figure class="frame"><img src="images/photo-05.jpg" alt="Photo 5 — replace with a description" loading="lazy"><figcaption>05</figcaption></figure>
+        <figure class="frame tall"><img src="images/photo-06.jpg" alt="Photo 6 — replace with a description" loading="lazy"><figcaption>06</figcaption></figure>
+        <figure class="frame"><img src="images/photo-07.jpg" alt="Photo 7 — replace with a description" loading="lazy"><figcaption>07</figcaption></figure>
+        <figure class="frame"><img src="images/photo-08.jpg" alt="Photo 8 — replace with a description" loading="lazy"><figcaption>08</figcaption></figure>
+        <figure class="frame"><img src="images/photo-09.jpg" alt="Photo 9 — replace with a description" loading="lazy"><figcaption>09</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- VIDEO: replace data-youtube with your video IDs (the part after v= in a YouTube link) -->
+    <section id="video" class="block">
+      <h2>Video</h2>
+      <p class="intro">Music videos, live sessions and short-form edits.</p>
+      <div class="reels">
+        <article class="reel feature">
+          <div class="screen" data-youtube=""></div>
+          <h3>Featured piece title</h3>
+          <p>One line on what it is, who it was for, and what you did: shot, cut, graded.</p>
+        </article>
+        <article class="reel">
+          <div class="screen" data-youtube=""></div>
+          <h3>Live session</h3>
+          <p>Kids Table, recorded live.</p>
+        </article>
+        <article class="reel">
+          <div class="screen" data-youtube=""></div>
+          <h3>“Pink and White” cover</h3>
+          <p>Frank Ocean cover, shot and edited for Instagram.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- MUSIC -->
+    <section id="music" class="block music">
+      <h2>Music</h2>
+      <div class="music-grid">
+        <div>
+          <p class="big">Keys in Kids Table, an indie band from Washington,&nbsp;DC.</p>
+          <p>
+            Our debut album <em>3AM Club</em> came out in September 2026,
+            self-produced and self-released, with a headline run from Richmond
+            to Nashville to Wilmington. I also handle a lot of the band behind the
+            scenes: booking, social, and the business side.
+          </p>
+          <ul class="links">
+            <li><a href="#" data-todo="spotify">Listen on Spotify</a></li>
+            <li><a href="#" data-todo="instagram">Kids Table on Instagram</a></li>
+          </ul>
+        </div>
+        <dl class="facts">
+          <div><dt>Album</dt><dd><em>3AM Club</em>, 2026</dd></div>
+          <div><dt>Streams</dt><dd>150K+</dd></div>
+          <div><dt>Instrument</dt><dd>Nord Electro 6D</dd></div>
+          <div><dt>Home rooms</dt><dd>Pearl Street Warehouse, Ottobar, Berlin&nbsp;NYC</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ENGINEERING -->
+    <section id="engineering" class="block eng">
+      <h2>Engineering</h2>
+      <p class="intro">The day job: back-end and infrastructure software, mostly data that has to be right at scale.</p>
+      <ol class="cv">
+        <li>
+          <p class="when">2022 – now</p>
+          <div>
+            <h3>Software Engineer, Microsoft Azure HPC</h3>
+            <p>Guest Health Reporting: the service that watches GPU clusters for hardware faults, diagnoses them and drives remediation for large AI training customers. Log processing and upload pipelines, health signals, and the technical direction of the service.</p>
+          </div>
+        </li>
+        <li>
+          <p class="when">Before</p>
+          <div>
+            <h3>Software Engineer, IBM</h3>
+            <p>Back-end services on IBM Cloud. Add a line on what you built.</p>
+          </div>
+        </li>
+        <li>
+          <p class="when">Education</p>
+          <div>
+            <h3>Master’s degree</h3>
+            <p>Add school and field.</p>
+          </div>
+        </li>
+      </ol>
+      <p class="links"><a href="#" data-todo="resume">Resume (PDF)</a> <a href="#" data-todo="github">GitHub</a> <a href="#" data-todo="linkedin">LinkedIn</a></p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="block contact">
+      <h2>Say hi</h2>
+      <p>Shoots, shows, sessions, or a role on a back-end or infrastructure team.</p>
+      <a class="email" href="mailto:hello@bryan-truong.com">hello@bryan-truong.com</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year">2026</span> Bryan Truong. Made in DC.</p>
+  </footer>
+
+  <script>
+    // Live timecode: current time in DC, as HH:MM:SS;FF at 24 fps.
+    (function () {
+      var el = document.getElementById('timecode');
+      var fmt = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hour12: false, hour: '2-digit', minute: '2-digit', second: '2-digit' });
+      var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function pad(n) { return (n < 10 ? '0' : '') + n; }
+      function tick() {
+        var now = new Date();
+        var hms = fmt.format(now).replace(/^24/, '00');
+        var ff = still ? '00' : pad(Math.floor(now.getMilliseconds() / (1000 / 24)));
+        el.textContent = hms + ';' + ff;
+      }
+      tick();
+      setInterval(tick, still ? 1000 : 1000 / 24);
+      document.getElementById('year').textContent = new Date().getFullYear();
+    })();
+
+    // Photos that aren't uploaded yet show as empty frames instead of broken images.
+    document.querySelectorAll('.frame img').forEach(function (img) {
+      function mark() { img.closest('.frame').classList.add('empty'); }
+      if (img.complete && img.naturalWidth === 0) mark();
+      img.addEventListener('error', mark);
+    });
+
+    // Video slots: fill in data-youtube with a video ID to embed it.
+    document.querySelectorAll('.screen').forEach(function (s) {
+      var id = s.getAttribute('data-youtube');
+      if (!id) { s.classList.add('empty'); return; }
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id);
+      f.title = s.parentElement.querySelector('h3').textContent;
+      f.loading = 'lazy';
+      f.allow = 'accelerometer; encrypted-media; gyroscope; picture-in-picture';
+      f.allowFullscreen = true;
+      s.appendChild(f);
+    });
+  </script>
+</body>
+</html>
