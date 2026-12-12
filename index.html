@@ -10,7 +10,7 @@
   <meta property="og:url" content="https://bryan-truong.com">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -28,24 +28,25 @@
   </header>
 
   <main id="top">
-    <!-- HERO: name set big, a live timecode of the current time in DC -->
     <section class="hero">
-      <p class="tc" aria-label="Current time in Washington, DC">
-        <span id="timecode">03:00:00;00</span>
-        <span class="tc-place">Washington, DC</span>
-      </p>
+      <p class="eyebrow">Independent portfolio / Washington, DC</p>
       <h1>Bryan<br>Truong</h1>
-      <p class="lede">
-        I shoot photos and video, play keys in the DC band Kids Table,
-        and build the back-end systems that keep GPU clusters healthy.
-        Most of my best work happens somewhere around 3&nbsp;a.m.
-      </p>
+      <div class="hero-bottom">
+        <div>
+          <p class="disciplines">Photography. Film. Music. Engineering.</p>
+          <p class="lede">
+            Photographer, videographer, and keyboardist in Kids Table.
+            Software engineer building infrastructure for large-scale GPU systems.
+          </p>
+        </div>
+        <a class="work-link" href="#photo">Explore work <span aria-hidden="true">↘</span></a>
+      </div>
     </section>
 
     <!-- PHOTO: drop files into /images named photo-01.jpg … photo-09.jpg -->
     <section id="photo" class="block">
-      <h2>Photo</h2>
-      <p class="intro">Shows, portraits and city at night, mostly on a Sony a7&nbsp;IV.</p>
+      <h2><span class="section-index" aria-hidden="true">01 /</span> Photography</h2>
+      <p class="intro">Live performance, portraits, and urban photography.</p>
       <div class="sheet">
         <figure class="frame tall"><img src="images/photo-01.jpg" alt="Photo 1 — replace with a description" loading="lazy"><figcaption>01</figcaption></figure>
         <figure class="frame"><img src="images/photo-02.jpg" alt="Photo 2 — replace with a description" loading="lazy"><figcaption>02</figcaption></figure>
@@ -61,13 +62,14 @@
 
     <!-- VIDEO: replace data-youtube with your video IDs (the part after v= in a YouTube link) -->
     <section id="video" class="block">
-      <h2>Video</h2>
+      <h2><span class="section-index" aria-hidden="true">02 /</span> Film &amp; video</h2>
       <p class="intro">Music videos, live sessions and short-form edits.</p>
       <div class="reels">
         <article class="reel feature">
           <div class="screen" data-youtube=""></div>
-          <h3>Featured piece title</h3>
-          <p>One line on what it is, who it was for, and what you did: shot, cut, graded.</p>
+          <h3>Featured film</h3>
+          <!-- Add the project title, client, and production credits here. -->
+          <p>Selected cinematography and editing.</p>
         </article>
         <article class="reel">
           <div class="screen" data-youtube=""></div>
@@ -84,15 +86,16 @@
 
     <!-- MUSIC -->
     <section id="music" class="block music">
-      <h2>Music</h2>
+      <h2><span class="section-index" aria-hidden="true">03 /</span> Music</h2>
       <div class="music-grid">
         <div>
-          <p class="big">Keys in Kids Table, an indie band from Washington,&nbsp;DC.</p>
+          <p class="big">Keyboardist.<br>Kids Table.</p>
           <p>
-            Our debut album <em>3AM Club</em> came out in September 2026,
-            self-produced and self-released, with a headline run from Richmond
-            to Nashville to Wilmington. I also handle a lot of the band behind the
-            scenes: booking, social, and the business side.
+            Washington, DC indie band. Our debut album <em>3AM Club</em>,
+            released in September 2026, was independently produced and released,
+            with headline performances in Richmond, Nashville, and Wilmington.
+            Alongside keyboards, my responsibilities include booking,
+            social media, and business operations.
           </p>
           <ul class="links">
             <li><a href="#" data-todo="spotify">Listen on Spotify</a></li>
@@ -103,15 +106,15 @@
           <div><dt>Album</dt><dd><em>3AM Club</em>, 2026</dd></div>
           <div><dt>Streams</dt><dd>150K+</dd></div>
           <div><dt>Instrument</dt><dd>Nord Electro 6D</dd></div>
-          <div><dt>Home rooms</dt><dd>Pearl Street Warehouse, Ottobar, Berlin&nbsp;NYC</dd></div>
+          <div><dt>Venues</dt><dd>Pearl Street Warehouse, Ottobar, Berlin&nbsp;NYC</dd></div>
         </dl>
       </div>
     </section>
 
     <!-- ENGINEERING -->
     <section id="engineering" class="block eng">
-      <h2>Engineering</h2>
-      <p class="intro">The day job: back-end and infrastructure software, mostly data that has to be right at scale.</p>
+      <h2><span class="section-index" aria-hidden="true">04 /</span> Engineering</h2>
+      <p class="intro">Back-end systems, cloud infrastructure, and reliability at scale.</p>
       <ol class="cv">
         <li>
           <p class="when">2022 – now</p>
@@ -124,14 +127,14 @@
           <p class="when">Before</p>
           <div>
             <h3>Software Engineer, IBM</h3>
-            <p>Back-end services on IBM Cloud. Add a line on what you built.</p>
+            <p>Back-end services on IBM Cloud.</p>
           </div>
         </li>
         <li>
           <p class="when">Education</p>
           <div>
             <h3>Master’s degree</h3>
-            <p>Add school and field.</p>
+            <!-- Add school and field here. -->
           </div>
         </li>
       </ol>
@@ -140,33 +143,19 @@
 
     <!-- CONTACT -->
     <section id="contact" class="block contact">
-      <h2>Say hi</h2>
-      <p>Shoots, shows, sessions, or a role on a back-end or infrastructure team.</p>
+      <h2><span class="section-index" aria-hidden="true">05 /</span> Contact</h2>
+      <p>Photography and film commissions, music collaborations, and engineering opportunities.</p>
       <a class="email" href="mailto:hello@bryan-truong.com">hello@bryan-truong.com</a>
     </section>
   </main>
 
   <footer>
-    <p>© <span id="year">2026</span> Bryan Truong. Made in DC.</p>
+    <p>© <span id="year">2026</span> Bryan Truong</p>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
   </footer>
 
   <script>
-    // Live timecode: current time in DC, as HH:MM:SS;FF at 24 fps.
-    (function () {
-      var el = document.getElementById('timecode');
-      var fmt = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hour12: false, hour: '2-digit', minute: '2-digit', second: '2-digit' });
-      var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      function pad(n) { return (n < 10 ? '0' : '') + n; }
-      function tick() {
-        var now = new Date();
-        var hms = fmt.format(now).replace(/^24/, '00');
-        var ff = still ? '00' : pad(Math.floor(now.getMilliseconds() / (1000 / 24)));
-        el.textContent = hms + ';' + ff;
-      }
-      tick();
-      setInterval(tick, still ? 1000 : 1000 / 24);
-      document.getElementById('year').textContent = new Date().getFullYear();
-    })();
+    document.getElementById('year').textContent = new Date().getFullYear();
 
     // Photos that aren't uploaded yet show as empty frames instead of broken images.
     document.querySelectorAll('.frame img').forEach(function (img) {
