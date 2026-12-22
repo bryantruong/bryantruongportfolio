@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bryan Truong — photography, video, music, engineering</title>
-  <meta name="description" content="Bryan Truong (BT) is a Washington, DC photographer, videographer, keyboardist in Kids Table, and software engineer.">
+  <title>Bryan Truong — photography, video, music, boardsports</title>
+  <meta name="description" content="Bryan Truong (BT) is a Washington, DC photographer, videographer, and keyboardist in Kids Table.">
   <meta property="og:title" content="Bryan Truong">
-  <meta property="og:description" content="Photography, video, music and engineering from Washington, DC.">
+  <meta property="og:description" content="Photography, video, music and boardsports from Washington, DC.">
   <meta property="og:url" content="https://bryan-truong.com">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,7 +23,6 @@
       <a href="#video">Video</a>
       <a href="#music">Music</a>
       <a href="#boardsports">Boardsports</a>
-      <a href="#engineering">Engineering</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
@@ -35,8 +34,7 @@
         <div>
           <p class="disciplines">Hi, my name is Bryan.</p>
           <p class="lede">
-            I have no shortage of hobbies and passions, and this website essentially serves as a place for me to highlight some of the things that I've worked on that I was excited about.
-            I'm inspired by so many things, it is difficult for me to narrow it down and categorize them, but generally speaking, my life has been shaped by skateboarding culture and the creative communities that surround it (music, photography, videography, art, etc).
+            I have no shortage of hobbies and passions, and this website essentially serves as a place for me to highlight some of the things that I'm stoked on.
             Thanks for stopping by!
           </p>
         </div>
@@ -124,24 +122,38 @@
     <!-- VIDEO: replace data-youtube with your video IDs (the part after v= in a YouTube link) -->
     <section id="video" class="block">
       <h2><span class="section-index" aria-hidden="true">02 /</span> Film &amp; video</h2>
-      <p class="intro">Video has always been my first love in terms of creative expression (growing up watching and making skateboarding videos). I have a YouTube channel with over 5,000 subscribers and content ranges from tech, to music, to skateboarding, and to general lifestyle content. I'm also lucky enough to shoot a lot of the content for my band, Kids Table, and have shot a few others as well. Here are a few highlights!</p>
-      <div class="reels">
-        <article class="reel feature">
-          <div class="screen" data-youtube="WN0FXwAcfuE"></div>
-          <h3>Kids Table — “Killing Time”</h3>
-          <p>This is a music video that I made for my band Kids Table's single “Killing Time”.</p>
-        </article>
-        <article class="reel">
-          <div class="screen" data-youtube=""></div>
-          <h3>Live session</h3>
-          <p>Kids Table, recorded live.</p>
-        </article>
-        <article class="reel">
-          <div class="screen" data-youtube=""></div>
-          <h3>“Pink and White” cover</h3>
-          <p>Frank Ocean cover, shot and edited for Instagram.</p>
-        </article>
+      <p class="intro"> Swipe or use the arrows to browse, then tap or click a video to watch it and read a bit about why I'm excited about it. I also have a <a href="https://www.youtube.com/@bryan_truong" target="_blank" rel="noopener">YouTube channel</a> with over 5,000 subscribers that has more videos (although I'm too busy to upload as often as I should)!</p>
+      <!-- To add a video: copy a <li> below, paste its YouTube ID into data-youtube, and write your note in .film-note. -->
+      <div class="film-controls">
+        <button type="button" class="film-arrow" data-dir="-1" aria-label="Previous videos">&larr;</button>
+        <button type="button" class="film-arrow" data-dir="1" aria-label="Next videos">&rarr;</button>
       </div>
+      <ul class="film-track" aria-label="Videos">
+        <li class="film-card" data-youtube="WN0FXwAcfuE">
+          <h3>Kids Table — “Killing Time” Music Video</h3>
+          <p class="film-note">This is a music video that I directed, shot, and edited for my band, Kids Table. For a DIY video that cost $0 to make, I'm pleased with how it came out! Mounting my camera high enough to have the top-down angle was a fun challenge, and the band is always nice enough to entertain my ideas.</p>
+        </li>
+        <li class="film-card" data-youtube="ucS0DQzCGec">
+          <h3>A week in Banff and Jasper</h3>
+          <p class="film-note">My partner and I got engaged on a trip to Banff and Jasper when the Dominic Fike album had just come out, so it became the de facto soundtrack to our trip. When we got back, I had enough clips to make a little highlight reel/edit of the trip. I love the song and obviously look back at the trip with great nostalgia. Enjoy!</p>
+        </li>
+        <li class="film-card" data-youtube="E4RBOUSk8VE">
+          <h3>Dogs With Hats — Birdie (Live at DC9)</h3>
+          <p class="film-note">I found this band, Dogs With Hats, because their booking agent had reached out to my band (Kids Table) and has helped us out with booking some shows in the past. When Dogs With Hats came to DC, I filmed a few videos, one of which was this one. I love how the black and white film emulation looks- it gives the video a dramatic look, and the grain feels very cinematic!</p>
+        </li>
+        <li class="film-card" data-youtube="89h3s9kKlQ4">
+          <h3>Going Remote as a Software Engineer (and Big Tech's RTO)</h3>
+          <p class="film-note">This was my first time scripting a video (as opposed to just hitting record and winging it). I eventually would love to start making shorter, documentary-style investigative videos (ideally not about tech), so this was a first step in that direction.</p>
+        </li>
+        <li class="film-card" data-youtube="">
+          <h3>Live session</h3>
+          <p class="film-note">Kids Table, recorded live.</p>
+        </li>
+        <li class="film-card" data-youtube="">
+          <h3>“Pink and White” cover</h3>
+          <p class="film-note">Frank Ocean cover, shot and edited for Instagram.</p>
+        </li>
+      </ul>
     </section>
 
     <!-- MUSIC -->
@@ -166,56 +178,37 @@
     <!-- BOARDSPORTS -->
     <section id="boardsports" class="block">
       <h2><span class="section-index" aria-hidden="true">04 /</span> Boardsports</h2>
-      <p class="intro">Skateboarding, surfing and snowboarding. Clips coming soon.</p>
-      <div class="reels even">
-        <article class="reel">
-          <div class="screen" data-youtube=""></div>
-          <h3>Skateboarding</h3>
-        </article>
-        <article class="reel">
-          <div class="screen" data-youtube=""></div>
-          <h3>Surfing</h3>
-        </article>
-        <article class="reel">
-          <div class="screen" data-youtube=""></div>
-          <h3>Snowboarding</h3>
-        </article>
+      <p class="intro">I grew up a little skate rat and skateboarding has been a huge part of my life. I got into surfing in high school and discovered snowboarding towards the end of college! Here are some of my favorite photos or clips (though I certainly need to get more)!</p>
+      <!--
+        To add a photo (opens big when clicked), put web-sized JPEGs in images/portfolio/ and add:
+          <figure class="frame"><img src="images/portfolio/NAME-1280.jpg" srcset="images/portfolio/NAME-640.jpg 640w, images/portfolio/NAME-1280.jpg 1280w" sizes="(max-width: 760px) 50vw, 25vw" width="1280" height="853" alt="Describe the photo" loading="lazy" decoding="async"></figure>
+        To add a video (plays in a pop-up when clicked), add:
+          <figure class="tile video" data-youtube="VIDEO_ID" data-title="Optional title"><p class="film-note">Optional note.</p></figure>
+        Boardsports videos are treated as vertical (YouTube Shorts); add data-landscape to a video figure for a normal widescreen video.
+      -->
+      <div class="film-controls">
+        <button type="button" class="film-arrow" data-dir="-1" aria-label="Previous">&larr;</button>
+        <button type="button" class="film-arrow" data-dir="1" aria-label="Next">&rarr;</button>
       </div>
-    </section>
-
-    <!-- ENGINEERING -->
-    <section id="engineering" class="block eng">
-      <h2><span class="section-index" aria-hidden="true">05 /</span> Engineering</h2>
-      <p class="intro">Back-end systems, cloud infrastructure, and reliability at scale.</p>
-      <ol class="cv">
-        <li>
-          <p class="when">2022 – now</p>
-          <div>
-            <h3>Software Engineer, Microsoft Azure HPC</h3>
-            <p>Guest Health Reporting: the service that watches GPU clusters for hardware faults, diagnoses them and drives remediation for large AI training customers. Log processing and upload pipelines, health signals, and the technical direction of the service.</p>
-          </div>
-        </li>
-        <li>
-          <p class="when">Before</p>
-          <div>
-            <h3>Software Engineer, IBM</h3>
-            <p>Back-end services on IBM Cloud.</p>
-          </div>
-        </li>
-        <li>
-          <p class="when">Education</p>
-          <div>
-            <h3>Master’s degree</h3>
-            <!-- Add school and field here. -->
-          </div>
-        </li>
-      </ol>
-      <p class="links"><a href="#" data-todo="resume">Resume (PDF)</a> <a href="#" data-todo="github">GitHub</a> <a href="#" data-todo="linkedin">LinkedIn</a></p>
+      <div class="film-track board-track">
+        <figure class="tile video" data-youtube="GbcLMLbhecs"></figure>
+        <figure class="tile video" data-youtube="imuyby33mg0"></figure>
+        <figure class="tile video" data-youtube="_3xtJfdU7rs"></figure>
+        <figure class="frame">
+          <img src="images/boardsports/backside_hack.jpg" width="1024" height="683" alt="Surfer carving a backside hack off the top of a breaking wave" style="object-position: 27% 50%" loading="lazy" decoding="async">
+        </figure>
+        <figure class="frame">
+          <img src="images/boardsports/barrel.jpg" width="1024" height="683" alt="Surfer driving along a glassy green wave as it begins to barrel" style="object-position: 44% 50%" loading="lazy" decoding="async">
+        </figure>
+        <figure class="frame">
+          <img src="images/boardsports/frontside_snap.jpg" width="1024" height="683" alt="Surfer snapping a frontside turn on a sparkling wave" style="object-position: 46% 50%" loading="lazy" decoding="async">
+        </figure>
+      </div>
     </section>
 
     <!-- CONTACT -->
     <section id="contact" class="block contact">
-      <h2><span class="section-index" aria-hidden="true">06 /</span> Contact</h2>
+      <h2><span class="section-index" aria-hidden="true">05 /</span> Contact</h2>
       <p>For booking inquiries or general inquiries, reach out via:</p>
       <a class="email" href="mailto:hello@bryan-truong.com">hello@bryan-truong.com</a>
     </section>
@@ -229,6 +222,15 @@
   <dialog id="lightbox" aria-label="Photo viewer">
     <button type="button" class="lightbox-close" aria-label="Close photo">&times;</button>
     <img alt="">
+  </dialog>
+
+  <dialog id="film-viewer" aria-label="Video player">
+    <button type="button" class="lightbox-close" aria-label="Close video">&times;</button>
+    <div class="film-panel">
+      <div class="film-player"></div>
+      <h3></h3>
+      <p></p>
+    </div>
   </dialog>
 
   <script>
@@ -267,17 +269,95 @@
       img.addEventListener('error', mark);
     });
 
-    // Video slots: fill in data-youtube with a video ID to embed it.
-    document.querySelectorAll('.screen').forEach(function (s) {
-      var id = s.getAttribute('data-youtube');
-      if (!id) { s.classList.add('empty'); return; }
-      var f = document.createElement('iframe');
-      f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id);
-      f.title = s.parentElement.querySelector('h3').textContent;
-      f.loading = 'lazy';
-      f.allow = 'accelerometer; encrypted-media; gyroscope; picture-in-picture';
-      f.allowFullscreen = true;
-      s.appendChild(f);
+    // Video player pop-up shared by the film carousel and the boardsports grid.
+    var filmViewer = document.getElementById('film-viewer');
+    var filmPlayer = filmViewer.querySelector('.film-player');
+    var filmOpener = null;
+
+    function videoThumb(id, name, text, thumbUrl, vertical) {
+      var thumb = document.createElement('button');
+      thumb.type = 'button';
+      thumb.className = 'film-thumb';
+      thumb.setAttribute('aria-label', name ? 'Play: ' + name : 'Play video');
+      var img = new Image();
+      img.alt = '';
+      img.loading = 'lazy';
+      // oar2 is the true 9:16 frame of a vertical video (hqdefault has blurred side bars).
+      img.src = thumbUrl || 'https://i.ytimg.com/vi/' + encodeURIComponent(id) + (vertical ? '/oar2.jpg' : '/hqdefault.jpg');
+      thumb.appendChild(img);
+      if (vertical) thumb.classList.add('vertical');
+      thumb.insertAdjacentHTML('beforeend', '<span class="film-play" aria-hidden="true"></span>');
+      thumb.addEventListener('click', function () {
+        filmOpener = thumb;
+        var f = document.createElement('iframe');
+        f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0';
+        f.title = name || 'Video';
+        f.allow = 'autoplay; accelerometer; encrypted-media; gyroscope; picture-in-picture';
+        f.allowFullscreen = true;
+        filmPlayer.replaceChildren(f);
+        filmViewer.classList.toggle('vertical', !!vertical);
+        filmViewer.querySelector('h3').textContent = name;
+        filmViewer.querySelector('p').textContent = text;
+        filmViewer.showModal();
+      });
+      return thumb;
+    }
+
+    filmViewer.querySelector('.lightbox-close').addEventListener('click', function () { filmViewer.close(); });
+    filmViewer.addEventListener('click', function (e) { if (e.target === filmViewer) filmViewer.close(); });
+    // Removing the iframe on close stops the video.
+    filmViewer.addEventListener('close', function () {
+      filmPlayer.replaceChildren();
+      if (filmOpener) filmOpener.focus();
+    });
+
+    // Boardsports video tiles.
+    document.querySelectorAll('.tile.video').forEach(function (tile) {
+      var note = tile.querySelector('.film-note');
+      tile.insertBefore(videoThumb(
+        tile.getAttribute('data-youtube'),
+        tile.getAttribute('data-title') || '',
+        note ? note.textContent.trim() : '',
+        tile.getAttribute('data-thumb'),
+        !tile.hasAttribute('data-landscape')
+      ), tile.firstChild);
+    });
+
+    // Carousels (Film & video, Boardsports): scroll sideways with arrows or swipe.
+    document.querySelectorAll('#video, #boardsports').forEach(function (section) {
+      var track = section.querySelector('.film-track');
+      var arrows = section.querySelectorAll('.film-arrow');
+
+      track.querySelectorAll('.film-card').forEach(function (card) {
+        var id = card.getAttribute('data-youtube');
+        var name = card.querySelector('h3').textContent;
+        var text = card.querySelector('.film-note');
+        var thumb;
+        if (id) {
+          thumb = videoThumb(id, name, text ? text.textContent.trim() : '', card.getAttribute('data-thumb'), card.hasAttribute('data-vertical'));
+        } else {
+          thumb = document.createElement('div');
+          thumb.className = 'film-thumb empty';
+          thumb.setAttribute('aria-hidden', 'true');
+        }
+        card.insertBefore(thumb, card.firstChild);
+      });
+
+      function sync() {
+        var max = track.scrollWidth - track.clientWidth - 1;
+        arrows[0].disabled = track.scrollLeft <= 0;
+        arrows[1].disabled = track.scrollLeft >= max;
+        arrows[0].parentElement.hidden = max <= 0;
+      }
+      arrows.forEach(function (a) {
+        a.addEventListener('click', function () {
+          track.scrollBy({ left: a.getAttribute('data-dir') * track.clientWidth * 0.8, behavior: 'smooth' });
+        });
+      });
+      track.addEventListener('scroll', sync, { passive: true });
+      window.addEventListener('resize', sync);
+      window.addEventListener('load', sync);
+      sync();
     });
   </script>
 </body>
