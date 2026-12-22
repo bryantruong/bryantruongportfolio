@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bryan Truong — photography, video, music, boardsports</title>
+  <title>Bryan Truong</title>
   <meta name="description" content="Bryan Truong (BT) is a Washington, DC photographer, videographer, and keyboardist in Kids Table.">
   <meta property="og:title" content="Bryan Truong">
   <meta property="og:description" content="Photography, video, music and boardsports from Washington, DC.">
@@ -141,17 +141,13 @@
           <h3>Dogs With Hats — Birdie (Live at DC9)</h3>
           <p class="film-note">I found this band, Dogs With Hats, because their booking agent had reached out to my band (Kids Table) and has helped us out with booking some shows in the past. When Dogs With Hats came to DC, I filmed a few videos, one of which was this one. I love how the black and white film emulation looks- it gives the video a dramatic look, and the grain feels very cinematic!</p>
         </li>
+        <li class="film-card" data-youtube="vC8DVAKVnXw">
+          <h3>Kids Table — “Dancing On My Own” (Robyn Cover), Live at Pearl Street Warehouse</h3>
+          <p class="film-note">Dominic LoCicero shot the handheld shot and gave me the angle from the balcony.  I set up the camera facing out towards the crowd and edited the video (as well as mixing the audio). I love how enthusiastic the crowd was at this show!</p>
+        </li>
         <li class="film-card" data-youtube="89h3s9kKlQ4">
           <h3>Going Remote as a Software Engineer (and Big Tech's RTO)</h3>
           <p class="film-note">This was my first time scripting a video (as opposed to just hitting record and winging it). I eventually would love to start making shorter, documentary-style investigative videos (ideally not about tech), so this was a first step in that direction.</p>
-        </li>
-        <li class="film-card" data-youtube="">
-          <h3>Live session</h3>
-          <p class="film-note">Kids Table, recorded live.</p>
-        </li>
-        <li class="film-card" data-youtube="">
-          <h3>“Pink and White” cover</h3>
-          <p class="film-note">Frank Ocean cover, shot and edited for Instagram.</p>
         </li>
       </ul>
     </section>
@@ -159,20 +155,28 @@
     <!-- MUSIC -->
     <section id="music" class="block music">
       <h2><span class="section-index" aria-hidden="true">03 /</span> Music</h2>
-      <div class="music-grid">
-        <div>
-          <p class="big">Keyboardist.<br>Kids Table.</p>
-          <p>
-            Music is one of my favorite hobbies and is a big part of my life!
-            I'll add links to some of my favorite projects that I've worked on
-            here soon (this website is very much a work-in-progress).
-          </p>
-          <ul class="links">
-            <li><a href="#" data-todo="spotify">Listen on Spotify</a></li>
-            <li><a href="#" data-todo="instagram">Kids Table on Instagram</a></li>
-          </ul>
-        </div>
+      <p class="intro">Music is one of my favorite hobbies and is a big part of my life!</p>
+
+      <h3 class="music-sub">Kids Table</h3>
+      <iframe class="spotify" title="Spotify: Kids Table" src="https://open.spotify.com/embed/artist/32kfAfuvBPUU3VIRgwS8o5?utm_source=generator&amp;theme=0" width="100%" height="352" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+      <h3 class="music-sub">Piano</h3>
+      <div class="film-controls">
+        <button type="button" class="film-arrow" data-dir="-1" aria-label="Previous videos">&larr;</button>
+        <button type="button" class="film-arrow" data-dir="1" aria-label="Next videos">&rarr;</button>
       </div>
+      <ul class="film-track" aria-label="Piano videos">
+        <li class="film-card" data-youtube="-YlFEMKjT84">
+          <h3>“Juna” by Clairo — Solo Piano Cover</h3>
+        </li>
+        <li class="film-card" data-youtube="h7GxxxAOOW0">
+          <h3>Jazz Piano Improvisation Over Bill Evans’ “Peace Piece”</h3>
+        </li>
+        <li class="film-card" data-youtube="VxTup5r3iuw">
+          <h3>“Misty” by Erroll Garner — Jazz Piano Cover</h3>
+        </li>
+      </ul>
+      <!-- SoundCloud tracks will go here, after the piano videos. -->
     </section>
 
     <!-- BOARDSPORTS -->
@@ -324,7 +328,7 @@
     });
 
     // Carousels (Film & video, Boardsports): scroll sideways with arrows or swipe.
-    document.querySelectorAll('#video, #boardsports').forEach(function (section) {
+    document.querySelectorAll('#video, #music, #boardsports').forEach(function (section) {
       var track = section.querySelector('.film-track');
       var arrows = section.querySelectorAll('.film-arrow');
 
