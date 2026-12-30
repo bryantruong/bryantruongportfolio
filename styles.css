@@ -249,4 +249,13 @@ footer a { text-decoration: none; }
 @media (max-width: 760px) { .board-track > .tile, .board-track > .frame { flex-basis: 62%; } }
 .music-sub { margin: 3.5rem 0 1.25rem; font-family: var(--display); font-size: clamp(1.75rem, 3.5vw, 2.5rem); font-weight: 400; line-height: 1; text-transform: uppercase; }
 .music .intro { margin-bottom: 0; }
-.spotify { display: block; max-width: 40rem; border: 0; border-radius: 12px; }
+.music-projects { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.5rem; margin-top: 3.5rem; align-items: start; }
+.music-feature { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+.music-feature > .music-sub { margin: 0; }
+.music-feature-copy { max-width: 32rem; margin: 0; color: var(--muted); }
+.music > .music-feature-copy { margin-bottom: 1rem; }
+.music-embed { display: block; width: 100%; max-width: 40rem; border: 0; border-radius: 12px; }
+@media (min-width: 960px) {
+  .music-projects { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.25rem, 3vw, 3rem); align-items: stretch; }
+  .music-feature { grid-template-rows: auto 1fr auto; align-items: start; }
+}
